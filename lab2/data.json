@@ -1,0 +1,38 @@
+[
+  {
+    "Point A": "New York",
+    "Point B": "Los Angeles",
+    "Date": "2024-07-15",
+    "Baggage weight": 20,
+    "Menu type": "Vegetarian"
+  },
+  {
+    "Point A": "Chicago",
+    "Point B": "Miami",
+    "Date": "2024-08-10",
+    "Baggage weight": 15,
+    "Menu type": "Non-Vegetarian"
+  },
+  {
+    "Point A": "San Francisco",
+    "Point B": "Seattle",
+    "Date": "2024-09-05",
+    "Baggage weight": 25,
+    "Menu type": "Vegan"
+  },
+  {
+    "Point A": "Boston",
+    "Point B": "Washington D.C.",
+    "Date": "2024-10-20",
+    "Baggage weight": 10,
+    "Menu type": "Gluten-Free"
+  },
+  {
+    "Point A": "Dallas",
+    "Point B": "Atlanta",
+    "Date": "2024-11-15",
+    "Baggage weight": 18,
+    "Menu type": "Kosher"
+  }
+]
+
